@@ -1,0 +1,22 @@
+/* Emberline Tactics page shell: the game itself is painted on canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #10131f; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  background:
+    radial-gradient(900px 500px at 20% 0%, #2a2140 0%, transparent 60%),
+    radial-gradient(900px 600px at 90% 100%, #3a1f1a 0%, transparent 55%),
+    #10131f;
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#board {
+  display: block; width: 100%; height: auto; border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(255,196,110,.25);
+  cursor: pointer; user-select: none; -webkit-user-select: none;
+}
+#hint {
+  position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+  color: #9aa3c0; font-size: 13px; letter-spacing: .02em;
+}
+@media (max-height: 760px) { #hint { display: none; } }
